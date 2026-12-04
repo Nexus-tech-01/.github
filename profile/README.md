@@ -18,6 +18,31 @@
 
 ---
 
+## Official websites and project directory / Sites officiels et projets
+
+HONTAVYR is led by **HONTONNOU Trésor (Trésor Hontonnou, HONTYX, GitHub: Tresor562)**. The official websites connect the company, founder and public software projects.
+
+| Official resource | Description |
+|---|---|
+| [HONTAVYR](https://hontavyr.vercel.app/) | Company, team and projects |
+| [HONTYX — HONTONNOU Trésor](https://tresor-hontonnou-portfolio-six.vercel.app/) | Personal portfolio and biography |
+| [HONTIX Connect](https://hontix-connect.vercel.app/) | WhatsApp bot connection platform |
+| [HONTAVYR on GitHub](https://github.com/Nexus-tech-01) | Organization and public repositories |
+| [HONTYX on GitHub](https://github.com/Tresor562) | Developer profile and public repositories |
+| [NexAI Connect](https://nexai-connect-v2.vercel.app/) | Telegram connection platform |
+| [NexTelegrambots](https://github.com/Nexus-tech-01/NexTelegrambots) | Telegram project documentation |
+| [KnowMe](https://github.com/Tresor562/knowMe_mpv) | Public KnowMe repository |
+| [NexCode](https://github.com/Tresor562/NexCode) | Programming learning platform |
+| [The Big Dipper](https://github.com/Tresor562/THE_BIG_DIPPER) | Messaging automation project |
+| [Dependency Atlas](https://github.com/Tresor562/Dependency-Atlas) | Developer tooling |
+| [DevEnv Doctor](https://github.com/Tresor562/DevEnv-Doctor) | Developer tools repository |
+| [KiroShelf](https://github.com/Tresor562/KiroShelf) | Public project repository |
+
+Other projects in the ecosystem include HONTIX, HontaAI, AnimEXis, NexNews, NexDownloader, NexGroup Manager, NexCanal Manager, NexPlayer, NexStick, NexGame and Stacy. See the official websites for current descriptions and availability. Private source repositories remain private.
+
+
+---
+
 ## 🌐 About HONTAVYR
 
 ```yaml
