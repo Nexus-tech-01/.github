@@ -1,0 +1,11 @@
+# HONTIX Connect
+
+Web portal for HONTIX, a WhatsApp multi-session automation project in the HONTAVYR ecosystem.
+
+- Website: https://hontix-connect.vercel.app/
+- About: https://hontix-connect.vercel.app/about
+- HONTIX project: https://hontavyr.vercel.app/projects/hontix
+- HONTAVYR: https://hontavyr.vercel.app/
+- Project catalogue: https://hontavyr.vercel.app/ecosystem
+- Founder: HONTONNOU Trésor (HONTYX, Tresor562), https://tresor-hontonnou-portfolio-six.vercel.app/
+- Public GitHub: https://github.com/Nexus-tech-01
