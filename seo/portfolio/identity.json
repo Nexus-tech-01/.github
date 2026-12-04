@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#person",
+      "name": "HONTONNOU Trésor",
+      "givenName": "Trésor",
+      "familyName": "HONTONNOU",
+      "alternateName": [
+        "HONTYX",
+        "HONTIX",
+        "Tresor562",
+        "Trésor Hontonnou"
+      ],
+      "url": "https://tresor-hontonnou-portfolio-six.vercel.app/",
+      "jobTitle": "Fondateur et CEO de HONTAVYR",
+      "sameAs": [
+        "https://github.com/Tresor562",
+        "https://t.me/tresor20001"
+      ],
+      "worksFor": {
+        "@id": "https://hontavyr.vercel.app/#organization"
+      },
+      "knowsAbout": [
+        "Cybersécurité",
+        "Intelligence artificielle",
+        "Développement logiciel",
+        "Automatisation",
+        "Bots"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hontavyr.vercel.app/#organization",
+      "name": "HONTAVYR",
+      "alternateName": [
+        "Nexus Tech",
+        "NexTech"
+      ],
+      "url": "https://hontavyr.vercel.app/",
+      "founder": {
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#person"
+      },
+      "sameAs": [
+        "https://github.com/Nexus-tech-01",
+        "https://t.me/thenexusorigin"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#profile",
+      "url": "https://tresor-hontonnou-portfolio-six.vercel.app/",
+      "mainEntity": {
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#person"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#website",
+      "url": "https://tresor-hontonnou-portfolio-six.vercel.app/",
+      "name": "HONTYX — HONTONNOU Trésor",
+      "publisher": {
+        "@id": "https://tresor-hontonnou-portfolio-six.vercel.app/#person"
+      }
+    }
+  ]
+}
