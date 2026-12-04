@@ -22,6 +22,8 @@
 
 HONTAVYR is led by **HONTONNOU Trésor (Trésor Hontonnou, HONTYX, GitHub: Tresor562)**. The official websites connect the company, founder and public software projects.
 
+**[Catalogue complet des projets HONTAVYR et HONTYX](https://hontavyr.vercel.app/ecosystem)**
+
 | Official resource | Description |
 |---|---|
 | [HONTAVYR](https://hontavyr.vercel.app/) | Company, team and projects |
