@@ -18,6 +18,24 @@
 
 ---
 
+## HONTAVYR — sites et projets publics officiels
+
+HONTAVYR est l'organisation technologique fondée par **Trésor HONTONNOU (HONTYX, Tresor562)**. HONTIX est son produit d'automatisation WhatsApp, et HONTIX CONNECT son service de connexion. Cet annuaire permet de retrouver les points d'entrée officiels sans accéder aux sources privées.
+
+| Identité ou projet | Site public officiel |
+| --- | --- |
+| HONTAVYR — organisation | [hontavyr.vercel.app](https://hontavyr.vercel.app/) |
+| HONTYX — fondateur et développeur | [Portfolio officiel](https://tresor-hontonnou-portfolio-six.vercel.app/) · [Profil GitHub](https://github.com/Tresor562) |
+| HONTIX — automatisation WhatsApp | [HONTIX CONNECT](https://hontix-connect.vercel.app/) |
+| NexAI — automatisation Telegram | [NexAI CONNECT](https://nexai-connect-v2.vercel.app/) · [NexAI sur Telegram](https://t.me/NexAi01_bot) |
+| Bots Telegram | [Documentation publique](https://nex-telegrambots.vercel.app/) · [NexTelegrambots](https://github.com/Nexus-tech-01/NexTelegrambots) |
+| KnowMe | [Site de l'application](https://knowme-android.vercel.app/) |
+| Projets publics du fondateur | [Annuaire GitHub HONTYX](https://github.com/Tresor562#official-public-project-directory--annuaire-des-projets-publics) |
+
+Les autres adresses et anciennes marques ne remplacent pas les sites officiels ci-dessus. Les projets internes et leurs sources restent privés.
+
+---
+
 <a id="hontix"></a>
 
 ## HONTIX · Guide de prise en main
