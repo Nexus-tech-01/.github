@@ -13,6 +13,12 @@ HONTAVYR est une organisation technologique et une communauté de développement
 - [English institutional reference](EN.md)
 - [Données structurées JSON-LD](entities.json)
 
+## Fiches thématiques
+- [HONTIX](HONTIX.md)
+- [Écosystème Telegram](TELEGRAM.md)
+- [KnowMe](KNOWME.md)
+- [Recherche et innovation](RESEARCH.md)
+
 Site institutionnel : https://hontavyr.vercel.app/
 Organisation GitHub : https://github.com/Nexus-tech-01
 Catalogue : https://hontavyr.vercel.app/ecosystem
