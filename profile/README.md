@@ -18,6 +18,12 @@
 
 ---
 
+## HONTAVYR Knowledge Center · documentation officielle
+
+Découvrez le [référentiel institutionnel public](https://github.com/Nexus-tech-01/.github/tree/main/knowledge) : [identité et mission](https://github.com/Nexus-tech-01/.github/blob/main/knowledge/COMPANY.md), [fondateur](https://github.com/Nexus-tech-01/.github/blob/main/knowledge/PEOPLE.md), [catalogue des produits](https://github.com/Nexus-tech-01/.github/blob/main/knowledge/PRODUCTS.md), [FAQ](https://github.com/Nexus-tech-01/.github/blob/main/knowledge/FAQ.md), [English reference](https://github.com/Nexus-tech-01/.github/blob/main/knowledge/EN.md).
+
+---
+
 ## HONTAVYR — sites et projets publics officiels
 
 HONTAVYR est l'organisation technologique fondée par **Trésor HONTONNOU (HONTYX, Tresor562)**. HONTIX est son produit d'automatisation WhatsApp, et HONTIX CONNECT son service de connexion. Cet annuaire permet de retrouver les points d'entrée officiels sans accéder aux sources privées.
